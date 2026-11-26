@@ -1,7 +1,5 @@
-![m5 max mac stuido badge](https://img.shields.io/badge/m5%20max%20mac%20studio-8A2BE2)
+![Moto Edge 50 Pro](https://img.shields.io/badge/Moto%20Edge%2050%20Pro-8A2BE2)
 
-Now using [Brew Bundles](https://docs.brew.sh/Brew-Bundle-and-Brewfile).
+Now with app lists from Fdroid and the Aurora Store.
 
-To save the current state: `brew bundle dump --force`
-
-To install on a new machine: `brew bundle --file=./Brewfile`
+Ready to trial android for desktop throughout december.
