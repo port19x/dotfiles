@@ -1,7 +1,7 @@
 [gpg]
 	format = ssh
 [user]
-	signingkey = /Users/port19/.ssh/github.pub
+	signingkey = /data/data/com.termux/files/home/.ssh/github.pub
 	name = port19
 	email = port19@port19.xyz
 [commit]
